@@ -8,7 +8,7 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
-## Unreleased
+## v1.8.53
 
 - chore: update github.com/bborbe/errors to v1.7.3, github.com/bborbe/k8s to v1.17.2, github.com/bborbe/validation to v1.5.14, github.com/onsi/gomega to v1.45.0
 
